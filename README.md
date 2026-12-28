@@ -1,6 +1,6 @@
 # Pull Request Dashboard
 
-*Last updated: 2026-12-27 03:30:50 UTC*
+*Last updated: 2026-12-28 03:56:34 UTC*
 
 ## Status Legend
 
@@ -12,15 +12,11 @@
 
 ### mllombardi/lombardi-py-forge
 
-| PR | Title | Author | Status | Created |
-|---|---|---|---|---|
-| [#1](https://github.com/mllombardi/lombardi-py-forge/pull/1) | update version | @mllombardi | 🟡 | 2025-12-22 |
+No open pull requests.
 
 ### mllombardi/lombardi-node-forge
 
-| PR | Title | Author | Status | Created |
-|---|---|---|---|---|
-| [#1](https://github.com/mllombardi/lombardi-node-forge/pull/1) | update version | @mllombardi | ⚪ | 2025-12-22 |
+No open pull requests.
 
 ### mllombardi/lombardi-hcl-forge
 
